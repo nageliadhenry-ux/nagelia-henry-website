@@ -13,7 +13,7 @@ const navLinks = [
 
 const socialLinks = [
   ["Instagram", "https://www.instagram.com/____nageliahenry/"],
-  ["TikTok", "https://www.tiktok.com/@bynagelia"],
+  ["TikTok", "https://www.tiktok.com/@by.nagelia"],
   ["LinkedIn", "https://www.linkedin.com/in/nagelia-henry-7a2946234"],
   ["Substack", "https://nagelia.substack.com/"],
   ["GitHub", "https://github.com/nageliadhenry-ux"],

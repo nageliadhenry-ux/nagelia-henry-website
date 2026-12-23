@@ -84,7 +84,7 @@ export default function Navbar() {
             </nav>
             <div className="flex gap-6 mt-8">
               {["Instagram","TikTok","LinkedIn"].map(s => (
-                <a key={s} href={s === "Instagram" ? "https://www.instagram.com/____nageliahenry/" : s === "TikTok" ? "https://www.tiktok.com/@bynagelia" : "https://www.linkedin.com/in/nagelia-henry-7a2946234"}
+                <a key={s} href={s === "Instagram" ? "https://www.instagram.com/____nageliahenry/" : s === "TikTok" ? "https://www.tiktok.com/@by.nagelia" : "https://www.linkedin.com/in/nagelia-henry-7a2946234"}
                   target="_blank" rel="noopener noreferrer"
                   className="font-sans text-xs tracking-widest uppercase text-charcoal-light hover:text-navy transition-colors">{s}</a>
               ))}
