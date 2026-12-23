@@ -78,7 +78,7 @@ export default function AboutPage() {
     { emoji: "🇯🇲", label: "Origin", value: "Clarendon, Jamaica" },
     { emoji: "🏙", label: "Previously", value: "New York City" },
     { emoji: "📍", label: "Based in", value: "Phoenix, Arizona" },
-    { emoji: "🎓", label: "Studying", value: "Digital Strategy & Audience Engagement" },
+    { emoji: "🎓", label: "Studying", value: "Strategic Communication" },
     { emoji: "🏫", label: "University", value: "Arizona State University" },
     { emoji: "💙", label: "Dream Career", value: "Marketing & Public Relations" },
     { emoji: "📱", label: "Loves", value: "Brand Strategy" },
@@ -413,14 +413,14 @@ export default function AboutPage() {
               </div>
               <h2 className="font-serif mb-8" style={{ fontSize: "clamp(2.4rem, 4vw, 3.8rem)", lineHeight: 1.1, color: "#1C3A5E" }}>Today.</h2>
               <div className="space-y-5 font-sans text-base leading-relaxed" style={{ color: "#3D3D3D" }}>
-                <p>Today I&apos;m studying Digital Strategy &amp; Audience Engagement at Arizona State University&apos;s Walter Cronkite School. I&apos;m continuing to build experience across every discipline that drives meaningful brands and communities.</p>
+                <p>Today I&apos;m studying Strategic Communication at Arizona State University&apos;s Walter Cronkite School. I&apos;m continuing to build experience across every discipline that drives meaningful brands and communities.</p>
                 <p>Every experience continues shaping the marketer and communicator I&apos;m becoming.</p>
               </div>
               <div className="mt-10 sticky rounded-xl" style={{ transform: "rotate(-1.2deg)" }}>
                 <p className="font-caveat text-navy text-lg px-2 py-1 leading-relaxed">
                   ASU Walter Cronkite School 🌵<br />
-                  Digital Strategy &amp; Audience Engagement<br />
-                  Class of 2027
+                  Strategic Communication<br />
+                  Class of 2028
                 </p>
               </div>
             </FadeSection>
