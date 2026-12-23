@@ -16,6 +16,7 @@ const socialLinks = [
   ["TikTok", "https://www.tiktok.com/@bynagelia"],
   ["LinkedIn", "https://www.linkedin.com/in/nagelia-henry-7a2946234"],
   ["Substack", "https://nagelia.substack.com/"],
+  ["GitHub", "https://github.com/nageliadhenry-ux"],
 ];
 
 export default function Footer() {
