@@ -57,9 +57,9 @@ export default function HomePage() {
   ];
 
   const featuredWork = [
-    { title: "Lido Complex", cat: "Luxury Hospitality", img: "/images/projects/lido.jpg", bg: "#EAF4FB", href: "/work" },
-    { title: "University Student Senate", cat: "Leadership & Design", img: "/images/senate/senate-poster-1.png", bg: "#C8DCF0", href: "/work" },
-    { title: "SAGA", cat: "Community & Events", img: "/images/saga/saga-poster.png", bg: "#D6EEE8", href: "/work" },
+    { title: "Lido Complex", cat: "Luxury Hospitality", img: "/images/lido/lido-1.jpg", bg: "#AEBFD8", href: "/work#lido-complex" },
+    { title: "University Student Senate", cat: "Leadership & Design", img: "/images/senate/senate-poster-1.png", bg: "#C8DCF0", href: "/work#university-student-senate" },
+    { title: "SAGA", cat: "Community & Events", img: "/images/saga/saga-poster.png", bg: "#D6EEE8", href: "/work#saga" },
   ];
 
   return (
