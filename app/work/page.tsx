@@ -356,12 +356,13 @@ interface Project {
 function ProjectCard({ project, onGallery, onCaseStudy }: { project: Project; onGallery?: () => void; onCaseStudy?: () => void }) {
   return (
     <motion.div
+      id={project.title.toLowerCase().replace(/\s+/g, "-")}
       initial={{ opacity: 0, y: 28 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
       whileHover={{ y: -6 }}
-      className="group bg-white rounded-3xl overflow-hidden transition-all duration-500"
+      className="group scroll-mt-28 bg-white rounded-3xl overflow-hidden transition-all duration-500"
       style={{ boxShadow: "0 2px 16px rgba(28,58,94,0.07)" }}
     >
       {/* Image */}
@@ -420,51 +421,14 @@ function ProjectCard({ project, onGallery, onCaseStudy }: { project: Project; on
 /* ─── DATA ──────────────────────────────────────────────────── */
 const projects: Project[] = [
   {
-    title: "Mock Campaigns",
-    role: "Strategist & Creative Director",
-    category: "Campaign Strategy & PR",
-    skills: ["Social Media Campaigns", "PR Strategy", "Brand Campaigns", "Creative Direction", "Content Strategy"],
-    summary: "A collection of mock social media campaigns, PR activations, and brand marketing concepts — demonstrating strategic thinking, creative execution, and audience-first storytelling across beauty, lifestyle, and culture.",
-    image: "/images/projects/lido.jpg",
-    accent: "#EAF4FB",
-    comingSoon: true,
-  },
-  {
-    title: "University Student Senate",
-    role: "Director of Engagement",
-    category: "Marketing · Strategy · Community",
-    skills: ["Campaign Design", "Communications", "Event Strategy", "Social Media", "Community Engagement"],
-    summary: "This wasn't a passive role. I led the communications and marketing function for an entire student government — building campaign strategies, designing engagement initiatives, and turning a bureaucratic institution into something students actually wanted to interact with.",
-    image: "/images/senate/jamaica-flag-event.jpg",
-    accent: "#C8DCF0",
-    gallery: [
-      { src: "/images/senate/senate-poster-1.png", caption: "USS Event Poster" },
-      { src: "/images/projects/gallery.png", caption: "Campus Campaign Design" },
-      { src: "/images/projects/official.png", caption: "Official USS Graphics" },
-    ],
-  },
-  {
-    title: "SAGA",
-    role: "President, Sexuality & Gender Alliance",
-    category: "Community Leadership & Events",
-    skills: ["Event Strategy", "Inclusive Programming", "Community Building", "DEI", "Communications"],
-    summary: "Led The New School's LGBTQIA+ student organization as President — fostering an inclusive campus community through events, outreach, executive board leadership, and collaborative programming. Championed DEI initiatives and created affirming spaces for queer students and allies.",
-    image: "/images/saga/saga-1.jpg",
+    title: "Content Creation",
+    role: "Creator — TikTok & Instagram",
+    category: "Creator & Social Media",
+    skills: ["TikTok", "Instagram", "Personal Branding", "Audience Growth", "Video Content"],
+    summary: "Built an authentic personal brand across TikTok (@by.nagelia, with 6.1K views on my top video) and Instagram (@____nageliahenry, 2.2K followers) — creating content around beauty, lifestyle, wellness, college, and storytelling. My creator portfolio has my latest makeup, skincare, and body care videos.",
+    image: "/images/social/tiktok-makeup.jpg",
     accent: "#D6EEE8",
-    gallery: [
-      { src: "/images/saga/saga-1.jpg", caption: "SAGA Community Event" },
-      { src: "/images/saga/saga-2.jpg", caption: "SAGA Programming" },
-      { src: "/images/saga/saga-poster.png", caption: "SAGA Event Poster" },
-    ],
-  },
-  {
-    title: "New School Free Press",
-    role: "Social Media Editor",
-    category: "Editorial & Student Media",
-    skills: ["Social Media", "Digital Storytelling", "Editorial", "Audience Engagement", "Content Strategy"],
-    summary: "Worked with The New School Free Press creating social media content, digital storytelling, audience engagement, and promoting student journalism. Shaped the publication's digital presence and built community around independent student media.",
-    image: "/images/projects/free-press.jpg",
-    accent: "#FAF8F4",
+    link: "https://nagelia-creator-portfolio.vercel.app",
   },
   {
     title: "Campus Campaign Design",
@@ -481,14 +445,70 @@ const projects: Project[] = [
     ],
   },
   {
-    title: "Content Creation",
-    role: "Creator — TikTok & Instagram",
-    category: "Creator & Social Media",
-    skills: ["TikTok", "Instagram", "Personal Branding", "Audience Growth", "Video Content"],
-    summary: "Built an authentic personal brand across TikTok (@bynagelia, 2.2K followers, 16.4K likes) and Instagram (@____nageliahenry, 2.1K followers) — creating content around beauty, lifestyle, wellness, college, and storytelling.",
-    image: "/images/social/social-1.jpg",
+    title: "Lido Complex",
+    role: "Marketing Strategist",
+    category: "Client Work · Hospitality",
+    skills: ["Marketing Proposal", "Brand Positioning", "Audience Segmentation", "Influencer Partnerships", "Campaign Planning"],
+    summary: "A year-long marketing proposal for Lido Complex, an oceanfront, multi-venue dining destination in Bermuda. It covers brand positioning (“Three Venues. One Stunning Destination.”), visitor and local audiences, digital and influencer strategy, a quarter-by-quarter rollout, and success targets including a 15% lift in social engagement in the first quarter.",
+    image: "/images/lido/lido-1.jpg",
+    accent: "#AEBFD8",
+    gallery: [
+      { src: "/images/lido/lido-1.jpg", caption: "Marketing Proposal" },
+      { src: "/images/lido/lido-2.jpg", caption: "Problem Statement" },
+      { src: "/images/lido/lido-3.jpg", caption: "Proposed Solution" },
+      { src: "/images/lido/lido-4.jpg", caption: "Marketing Strategies" },
+      { src: "/images/lido/lido-5.jpg", caption: "Success Indicators" },
+      { src: "/images/lido/lido-6.jpg", caption: "Project Timeline" },
+    ],
+  },
+  {
+    title: "University Student Senate",
+    role: "Director of Engagement",
+    category: "Marketing · Strategy · Community",
+    skills: ["Campaign Design", "Communications", "Event Strategy", "Social Media", "Community Engagement"],
+    summary: "This wasn't a passive role. I led the communications and marketing function for an entire student government — building campaign strategies, designing engagement initiatives, and turning a bureaucratic institution into something students actually wanted to interact with.",
+    image: "/images/senate/jamaica-flag-event.jpg",
+    accent: "#C8DCF0",
+    gallery: [
+      { src: "/images/senate/senate-poster-1.png", caption: "USS Event Poster" },
+      { src: "/images/projects/gallery.png", caption: "Campus Campaign Design" },
+      { src: "/images/projects/official.png", caption: "Official USS Graphics" },
+      { src: "/images/senate/jamaica-flag-day-2.jpg", caption: "Jamaica Flag Day" },
+    ],
+  },
+  {
+    title: "SAGA",
+    role: "President, Sexuality & Gender Alliance",
+    category: "Community Leadership & Events",
+    skills: ["Event Strategy", "Inclusive Programming", "Community Building", "DEI", "Communications"],
+    summary: "Led The New School's LGBTQIA+ student organization as President — fostering an inclusive campus community through events, outreach, executive board leadership, and collaborative programming. Championed DEI initiatives and created affirming spaces for queer students and allies.",
+    image: "/images/saga/saga-1.jpg",
     accent: "#D6EEE8",
-    link: "https://www.tiktok.com/@bynagelia",
+    gallery: [
+      { src: "/images/saga/saga-1.jpg", caption: "SAGA Community Event" },
+      { src: "/images/saga/saga-2.jpg", caption: "SAGA Programming" },
+      { src: "/images/saga/saga-portrait.jpg", caption: "SAGA Portrait" },
+      { src: "/images/saga/saga-poster.png", caption: "SAGA Event Poster" },
+    ],
+  },
+  {
+    title: "New School Free Press",
+    role: "Social Media Editor",
+    category: "Editorial & Student Media",
+    skills: ["Social Media", "Digital Storytelling", "Editorial", "Audience Engagement", "Content Strategy"],
+    summary: "Worked with The New School Free Press creating social media content, digital storytelling, audience engagement, and promoting student journalism. Shaped the publication's digital presence and built community around independent student media.",
+    image: "/images/projects/free-press.jpg",
+    accent: "#FAF8F4",
+  },
+  {
+    title: "Mock Campaigns",
+    role: "Strategist & Creative Director",
+    category: "Campaign Strategy & PR",
+    skills: ["Social Media Campaigns", "PR Strategy", "Brand Campaigns", "Creative Direction", "Content Strategy"],
+    summary: "A collection of mock social media campaigns, PR activations, and brand marketing concepts — demonstrating strategic thinking, creative execution, and audience-first storytelling across beauty, lifestyle, and culture.",
+    image: "/images/projects/lido.jpg",
+    accent: "#EAF4FB",
+    comingSoon: true,
   },
 ];
 
@@ -610,6 +630,7 @@ export default function WorkPage() {
                   whileHover={{ y: -6, rotate: 0 }}
                   style={{ transform: `rotate(${img.rotate})` }}
                   onClick={() => openGallery([
+                    { src: "/images/senate/jamaica-flag-event.jpg", caption: "Jamaica Flag Day Event" },
                     { src: "/images/senate/senate-poster-1.png", caption: "USS Mixer Poster" },
                     { src: "/images/projects/gallery.png", caption: "Campus Campaign" },
                     { src: "/images/projects/official.png", caption: "Official Graphics" },

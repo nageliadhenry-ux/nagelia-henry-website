@@ -21,7 +21,7 @@ export default function ResumePage() {
               <span className="text-cream-dark">·</span>
               <a href="https://www.linkedin.com/in/nagelia-henry-7a2946234" target="_blank" rel="noopener noreferrer" className="hover:text-navy transition-colors">LinkedIn</a>
               <span className="text-cream-dark">·</span>
-              <a href="https://www.tiktok.com/@bynagelia" target="_blank" rel="noopener noreferrer" className="hover:text-navy transition-colors">@bynagelia</a>
+              <a href="https://www.tiktok.com/@by.nagelia" target="_blank" rel="noopener noreferrer" className="hover:text-navy transition-colors">@by.nagelia</a>
             </div>
           </AnimatedSection>
         </div>
@@ -37,13 +37,13 @@ export default function ResumePage() {
                 <div className="space-y-7">
                   <div>
                     <p className="font-serif text-lg" style={{ color: "#1C3A5E" }}>Arizona State University</p>
-                    <p className="font-sans text-xs mt-1 leading-relaxed" style={{ color: "#4A7FA5" }}>B.S. Digital Strategy & Audience Engagement<br />Walter Cronkite School</p>
-                    <p className="font-sans text-xs mt-2" style={{ color: "#8A8A8A" }}>Expected 2027</p>
+                    <p className="font-sans text-xs mt-1 leading-relaxed" style={{ color: "#4A7FA5" }}>B.A. Strategic Communication<br />Walter Cronkite School</p>
+                    <p className="font-sans text-xs mt-2" style={{ color: "#8A8A8A" }}>Expected Fall 2028</p>
                   </div>
                   <div className="pt-7" style={{ borderTop: "1px solid rgba(184,212,236,0.4)" }}>
                     <p className="font-serif text-lg" style={{ color: "#1C3A5E" }}>The New School</p>
                     <p className="font-sans text-xs mt-1" style={{ color: "#4A7FA5" }}>New York City</p>
-                    <p className="font-sans text-xs mt-2" style={{ color: "#8A8A8A" }}>2023 – 2025</p>
+                    <p className="font-sans text-xs mt-2" style={{ color: "#8A8A8A" }}>2024 – 2026</p>
                   </div>
                 </div>
               </div>
@@ -52,7 +52,7 @@ export default function ResumePage() {
               <div className="bg-white rounded-3xl p-8 shadow-card">
                 <p className="label mb-7">Skills</p>
                 <div className="space-y-2">
-                  {["Digital Strategy","Social Media Marketing","Content Creation","Brand Storytelling","Audience Engagement","Editorial Writing","Community Management","Campaign Planning","PR & Communications","Influencer Marketing","Graphic Design","Canva / Adobe Suite","TikTok & Instagram"].map(s => (
+                  {["TikTok & Instagram","Short-Form Video Editing","Content Creation","Canva / Adobe Suite","Graphic Design","Photography & Videography","Social Media Marketing","Community Management","Audience Engagement","Brand Storytelling","Influencer Marketing","Campaign Planning","Copywriting & Editorial","PR & Communications"].map(s => (
                     <div key={s} className="flex items-center gap-2">
                       <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ background: "#C9A96E" }} />
                       <span className="font-sans text-sm text-charcoal">{s}</span>
@@ -71,6 +71,7 @@ export default function ResumePage() {
                   <div className="flex-1">
                     <p className="font-sans text-[9px] font-bold uppercase tracking-[0.28em] mb-1" style={{ color: "#FF7A59" }}>HubSpot Academy</p>
                     <p className="font-serif text-base leading-snug" style={{ color: "#1C3A5E" }}>Digital Marketing Certification</p>
+                    <p className="font-sans text-xs mt-1" style={{ color: "#8A8A8A" }}>June 2026 – July 2027</p>
                     <div className="flex flex-wrap gap-1.5 mt-3">
                       {["SEO", "Content Strategy", "Social Media", "Email Marketing", "Campaign Analytics"].map(s => (
                         <span key={s} className="font-sans text-[9px] font-medium px-2.5 py-1 rounded-full" style={{ background: "rgba(255,122,89,0.09)", color: "#FF7A59" }}>{s}</span>
@@ -110,7 +111,7 @@ export default function ResumePage() {
               <div className="bg-white rounded-3xl p-8 shadow-card">
                 <p className="label mb-6">Summary</p>
                 <p className="font-sans text-base text-charcoal leading-relaxed">
-                  Digital Strategy & Audience Engagement student with hands-on experience in social media marketing, content creation, editorial writing, brand storytelling, and student leadership. Passionate about building digital experiences across beauty, fashion, luxury hospitality, sports marketing, and PR.
+                  Strategic Communication student and beauty content creator with hands-on experience in short-form video, Canva design, and social media marketing. I make beauty and skincare content for TikTok and Instagram, and have created social content for a beauty brand, a student newspaper, and campus organizations.
                 </p>
               </div>
             </AnimatedSection>
@@ -119,9 +120,12 @@ export default function ResumePage() {
                 <p className="label mb-8">Experience</p>
                 <div className="space-y-10">
                   {[
+                    { title:"Beauty Content Creator", org:"TikTok & Instagram", period:"Present", bullets:["Plan, film, and edit get-ready-with-me videos, skincare routines, and photo carousels.","Built an Instagram audience of about 2,200 followers, with a top TikTok of 6.1K views on @by.nagelia.","Name and tag the products featured, with honest first impressions filmed in natural light."] },
+                    { title:"Social Media Marketing Intern", org:"Beauty Roma", period:"2023–2024", bullets:["Developed and executed social media content strategies across platforms to drive brand visibility.","Created platform-native content aligned with brand identity — photography direction, captions, story sequences.","Monitored analytics and translated insights into content optimizations."] },
+                    { title:"Marketing Strategist", org:"Lido Complex, Bermuda", period:"Client Project", bullets:["Wrote a year-long marketing proposal covering brand positioning, target audiences, and social media strategy.","Planned a quarter-by-quarter rollout with influencer partnerships, themed events, and a loyalty program.","Set success targets, including a 15% lift in social engagement in the first quarter."] },
                     { title:"Social Media Editor", org:"New School Free Press", period:"2024–2025", bullets:["Led digital storytelling and social media strategy for independent student publication.","Created platform-native content translating complex journalism into engaging, accessible formats for Gen Z audiences.","Grew digital presence through intentional content planning and audience engagement."] },
-                    { title:"Social Media Marketing Intern", org:"Beauty Roma", period:"2024", bullets:["Developed and executed social media content strategies across platforms to drive brand visibility.","Created platform-native content aligned with brand identity — photography direction, captions, story sequences.","Monitored analytics and translated insights into content optimizations."] },
-                    { title:"Director of Engagement", org:"University Student Senate, The New School", period:"2024–2025", bullets:["Led student engagement strategy, campus communications, event promotion, and digital outreach.","Developed branding and social media messaging for campus-wide initiatives.","Designed campaign materials for student government programming."] },
+                    { title:"Writer", org:"Her Campus", period:"2026", bullets:["Wrote digital articles on culture, trends, and student life for a Gen Z audience."] },
+                    { title:"Director of Engagement", org:"University Student Senate, The New School", period:"2025–2026", bullets:["Led student engagement strategy, campus communications, event promotion, and digital outreach.","Developed branding and social media messaging for campus-wide initiatives.","Designed campaign materials for student government programming."] },
                     { title:"President", org:"SAGA (Sexuality & Gender Alliance), The New School", period:"May 2025 – May 2026", bullets:["Led LGBTQIA+ student organization — executive board, event strategy, budgeting, campus partnerships.","Collaborated with faculty to advance diversity, equity, and inclusion programming.","Created inclusive events, marketing campaigns, and community-building experiences."] },
                     { title:"Orientation Leader", org:"The New School", period:"May 2025 – May 2026", bullets:["Supported incoming student transitions through orientation programming and peer mentorship.","Guided hundreds of students through campus community onboarding."] },
                   ].map((exp, i) => (

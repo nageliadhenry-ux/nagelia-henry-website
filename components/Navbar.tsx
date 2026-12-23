@@ -26,6 +26,9 @@ export default function Navbar() {
 
   useEffect(() => { setMenuOpen(false); }, [pathname]);
 
+  // The homepage hero is dark, so the menu is light until the page scrolls.
+  const onDark = pathname === "/" && !scrolled && !menuOpen;
+
   return (
     <>
       <motion.header
@@ -38,14 +41,14 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-16 flex items-center justify-between h-20">
           <Link href="/" className="group flex flex-col">
-            <span className="font-serif text-[1.35rem] text-navy leading-none tracking-wide">Nagelia Henry</span>
+            <span className={`font-serif text-[1.35rem] leading-none tracking-wide transition-colors ${onDark ? "text-ivory" : "text-navy"}`}>Nagelia Henry</span>
             <span className="font-sans text-[9px] tracking-[0.25em] uppercase text-slate-blue mt-0.5 opacity-0 group-hover:opacity-100 transition-opacity">Digital Strategist</span>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-7">
             {links.map(({ href, label }) => (
               <Link key={href} href={href}
-                className={`nav-link ${pathname === href ? "text-navy border-b border-navy pb-0.5" : ""}`}>
+                className={`nav-link ${onDark ? "nav-link-light" : ""} ${pathname === href ? "text-navy border-b border-navy pb-0.5" : ""}`}>
                 {label}
               </Link>
             ))}
@@ -55,9 +58,9 @@ export default function Navbar() {
           </nav>
 
           <button onClick={() => setMenuOpen(!menuOpen)} className="lg:hidden p-2 flex flex-col gap-1.5" aria-label="Menu">
-            <span className={`w-6 h-px bg-navy block transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`} />
-            <span className={`w-6 h-px bg-navy block transition-opacity duration-300 ${menuOpen ? "opacity-0" : ""}`} />
-            <span className={`w-6 h-px bg-navy block transition-all duration-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`} />
+            <span className={`w-6 h-px ${onDark ? "bg-ivory" : "bg-navy"} block transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`} />
+            <span className={`w-6 h-px ${onDark ? "bg-ivory" : "bg-navy"} block transition-opacity duration-300 ${menuOpen ? "opacity-0" : ""}`} />
+            <span className={`w-6 h-px ${onDark ? "bg-ivory" : "bg-navy"} block transition-all duration-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`} />
           </button>
         </div>
       </motion.header>
@@ -81,7 +84,7 @@ export default function Navbar() {
             </nav>
             <div className="flex gap-6 mt-8">
               {["Instagram","TikTok","LinkedIn"].map(s => (
-                <a key={s} href={s === "Instagram" ? "https://www.instagram.com/____nageliahenry/" : s === "TikTok" ? "https://www.tiktok.com/@bynagelia" : "https://www.linkedin.com/in/nagelia-henry-7a2946234"}
+                <a key={s} href={s === "Instagram" ? "https://www.instagram.com/____nageliahenry/" : s === "TikTok" ? "https://www.tiktok.com/@by.nagelia" : "https://www.linkedin.com/in/nagelia-henry-7a2946234"}
                   target="_blank" rel="noopener noreferrer"
                   className="font-sans text-xs tracking-widest uppercase text-charcoal-light hover:text-navy transition-colors">{s}</a>
               ))}

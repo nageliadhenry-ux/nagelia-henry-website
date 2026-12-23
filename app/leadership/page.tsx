@@ -15,13 +15,13 @@ const orientationImages: GalleryImage[] = [
 const sagaImages: GalleryImage[] = [
   { src: "/images/saga/saga-1.jpg", alt: "SAGA event", caption: "SAGA community event" },
   { src: "/images/saga/saga-2.jpg", alt: "SAGA programming", caption: "Inclusive campus programming" },
-  { src: "/images/saga/saga-poster.png", alt: "SAGA board spring 2026", caption: "SAGA Board — Spring 2026" },
+  { src: "/images/saga/saga-poster.png", alt: "SAGA event poster", caption: "SAGA event poster — April 2025" },
 ];
 
 const senateImages: GalleryImage[] = [
   { src: "/images/senate/senate-poster-1.png", alt: "Senate campaign poster", caption: "Campus campaign design" },
   { src: "/images/projects/official.png", alt: "University Student Senate", caption: "University Student Senate" },
-  { src: "/images/senate/senate-2.png", alt: "Senate event", caption: "Engagement campaign" },
+  { src: "/images/senate/jamaica-flag-event.jpg", alt: "Jamaica Flag Day event", caption: "Jamaica Flag Day event" },
 ];
 
 type GalleryKey = "orientation" | "saga" | "senate" | null;
@@ -173,7 +173,7 @@ export default function LeadershipPage() {
             <div className="mb-12">
               <div className="flex items-center gap-3 mb-6">
                 <span className="w-8 h-px" style={{ background: "#C9A96E" }} />
-                <p className="label">University Student Senate · 2024 – 2025</p>
+                <p className="label">University Student Senate · 2025 – 2026</p>
               </div>
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-end mb-10">
                 <div>

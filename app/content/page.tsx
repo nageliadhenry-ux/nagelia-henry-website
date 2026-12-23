@@ -5,8 +5,8 @@ import { motion } from "framer-motion";
 import AnimatedSection from "@/components/AnimatedSection";
 
 const platforms = [
-  { name: "TikTok", handle: "@bynagelia", href: "https://www.tiktok.com/@bynagelia", followers: "2,218", stat: "16.4K Likes", desc: "Short-form video storytelling about beauty, life, and becoming.", image: "/images/social/social-1.jpg", color: "bg-navy" },
-  { name: "Instagram", handle: "@____nageliahenry", href: "https://www.instagram.com/____nageliahenry/", followers: "2,144", stat: "Beauty · Confidence · ASU '27", desc: "Visual diary of becoming — from NYC to Phoenix and everything in between.", image: "/images/social/social-2.png", color: "bg-slate-blue" },
+  { name: "TikTok", handle: "@by.nagelia", href: "https://www.tiktok.com/@by.nagelia", followers: "6.1K", stat: "Views on my top video", desc: "I started over with a brand-new page: get-ready-with-me videos, skincare routines, and real life in my twenties.", image: "/images/social/tiktok-makeup.jpg", color: "bg-navy" },
+  { name: "Instagram", handle: "@____nageliahenry", href: "https://www.instagram.com/____nageliahenry/", followers: "2,199", stat: "Followers", desc: "Beauty, style, and lifestyle — from NYC to Arizona.", image: "/images/social/instagram-looks.jpg", color: "bg-slate-blue" },
   { name: "Substack", handle: "nagelia.substack.com", href: "https://nagelia.substack.com/", followers: "Essays", stat: "Independent Writing", desc: "Culture, identity, creativity, and healing. Long-form storytelling without the algorithm.", image: "/images/projects/portfolio-writing.png", color: "bg-denim-blue" },
   { name: "LinkedIn", handle: "Nagelia Henry", href: "https://www.linkedin.com/in/nagelia-henry-7a2946234", followers: "Network", stat: "Professional", desc: "Strategy, industry insight, and career building in public.", image: "/images/projects/portfolio-home.png", color: "bg-navy-mid" },
 ];
@@ -45,10 +45,10 @@ export default function ContentPage() {
         <div className="section-container">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-20">
             {[
-              { n: "2,218", l: "TikTok Followers" },
-              { n: "2,144", l: "Instagram Followers" },
-              { n: "16.4K", l: "TikTok Likes" },
-              { n: "4K+", l: "Combined Reach" },
+              { n: "6.1K", l: "Views on Top TikTok" },
+              { n: "2,199", l: "Instagram Followers" },
+              { n: "2.5K", l: "TikTok Likes" },
+              { n: "2.5K", l: "Combined Followers" },
             ].map((s, i) => (
               <AnimatedSection key={s.l} delay={i * 0.08}>
                 <div className="text-center p-7 bg-white rounded-3xl shadow-card">
@@ -97,7 +97,7 @@ export default function ContentPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
             {[
               { name: "YouTube", handle: "Coming soon", href: "#", desc: "Long-form video content in development." },
-              { name: "Website", handle: "nageliahenry.com", href: "/", desc: "The full picture — all in one place." },
+              { name: "Creator Portfolio", handle: "nagelia-creator-portfolio.vercel.app", href: "https://nagelia-creator-portfolio.vercel.app", desc: "My makeup, skincare, and body care videos." },
             ].map((p, i) => (
               <AnimatedSection key={p.name} delay={i * 0.08}>
                 <a href={p.href} className="group flex items-center justify-between bg-white rounded-3xl shadow-card p-6 hover:shadow-card-hover hover:-translate-y-0.5 transition-all duration-300">

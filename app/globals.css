@@ -99,6 +99,8 @@ a, button, [role="button"], label[for], .polaroid, .card-luxury, .clickable {
     color: #6B6B6B;
   }
   .nav-link:hover { color: #1C3A5E; }
+  .nav-link-light { color: #EAF4FB; }
+  .nav-link-light:hover { color: #FFFFFF; }
 
   /* ─── BUTTONS ─── */
   .btn-primary {
