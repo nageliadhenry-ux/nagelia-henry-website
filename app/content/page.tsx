@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import AnimatedSection from "@/components/AnimatedSection";
 
 const platforms = [
-  { name: "TikTok", handle: "@by.nagelia", href: "https://www.tiktok.com/@by.nagelia", followers: "6.1K", stat: "Views on my top video", desc: "Get-ready-with-me videos, skincare routines, and real life in my twenties.", image: "/images/social/tiktok-makeup.jpg", color: "bg-navy" },
+  { name: "TikTok", handle: "@by.nagelia", href: "https://www.tiktok.com/@by.nagelia", followers: "6.1K", stat: "Views on my top video", desc: "I started over with a brand-new page: get-ready-with-me videos, skincare routines, and real life in my twenties.", image: "/images/social/tiktok-makeup.jpg", color: "bg-navy" },
   { name: "Instagram", handle: "@____nageliahenry", href: "https://www.instagram.com/____nageliahenry/", followers: "2,199", stat: "Followers", desc: "Beauty, style, and lifestyle — from NYC to Arizona.", image: "/images/social/instagram-looks.jpg", color: "bg-slate-blue" },
   { name: "Substack", handle: "nagelia.substack.com", href: "https://nagelia.substack.com/", followers: "Essays", stat: "Independent Writing", desc: "Culture, identity, creativity, and healing. Long-form storytelling without the algorithm.", image: "/images/projects/portfolio-writing.png", color: "bg-denim-blue" },
   { name: "LinkedIn", handle: "Nagelia Henry", href: "https://www.linkedin.com/in/nagelia-henry-7a2946234", followers: "Network", stat: "Professional", desc: "Strategy, industry insight, and career building in public.", image: "/images/projects/portfolio-home.png", color: "bg-navy-mid" },
