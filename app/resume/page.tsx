@@ -43,7 +43,7 @@ export default function ResumePage() {
                   <div className="pt-7" style={{ borderTop: "1px solid rgba(184,212,236,0.4)" }}>
                     <p className="font-serif text-lg" style={{ color: "#1C3A5E" }}>The New School</p>
                     <p className="font-sans text-xs mt-1" style={{ color: "#4A7FA5" }}>New York City</p>
-                    <p className="font-sans text-xs mt-2" style={{ color: "#8A8A8A" }}>2023 – 2026</p>
+                    <p className="font-sans text-xs mt-2" style={{ color: "#8A8A8A" }}>2024 – 2026</p>
                   </div>
                 </div>
               </div>
