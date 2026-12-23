@@ -320,12 +320,12 @@ export default function HomePage() {
               {/* Sticky note annotation */}
               <div className="sticky rounded-xl mb-8" style={{ transform: "rotate(-1.5deg)", display: "inline-block" }}>
                 <p className="font-caveat text-navy text-base px-2 py-1">
-                  @bynagelia · @____nageliahenry 💙
+                  @by.nagelia · @____nageliahenry 💙
                 </p>
               </div>
 
               <div className="flex gap-4">
-                <a href="https://www.tiktok.com/@bynagelia" target="_blank" rel="noopener noreferrer" className="btn-primary text-xs" style={{ padding: "8px 18px" }}>TikTok ↗</a>
+                <a href="https://www.tiktok.com/@by.nagelia" target="_blank" rel="noopener noreferrer" className="btn-primary text-xs" style={{ padding: "8px 18px" }}>TikTok ↗</a>
                 <a href="https://www.instagram.com/____nageliahenry/" target="_blank" rel="noopener noreferrer" className="btn-secondary text-xs" style={{ padding: "8px 18px" }}>Instagram ↗</a>
               </div>
             </FadeSection>
@@ -333,8 +333,8 @@ export default function HomePage() {
             <FadeSection delay={0.2}>
               <div className="grid grid-cols-2 gap-5">
                 {[
-                  { platform: "TikTok", handle: "@bynagelia", stat: "2,218", unit: "Followers", stat2: "16.4K", unit2: "Likes", color: "#EAF4FB", accent: "#7BAFD4" },
-                  { platform: "Instagram", handle: "@____nageliahenry", stat: "2,144", unit: "Followers", stat2: "Beauty · Lifestyle", unit2: "Content Pillars", color: "#D6EEE8", accent: "#4A7FA5" },
+                  { platform: "TikTok", handle: "@by.nagelia", stat: "6.1K", unit: "Views on top video", stat2: "2.5K", unit2: "Likes", color: "#EAF4FB", accent: "#7BAFD4" },
+                  { platform: "Instagram", handle: "@____nageliahenry", stat: "2,199", unit: "Followers", stat2: "Beauty · Style", unit2: "Content Pillars", color: "#D6EEE8", accent: "#4A7FA5" },
                   { platform: "Substack", handle: "nagelia.substack.com", stat: "Writing", unit: "Essays & Stories", stat2: "Long-form", unit2: "Storytelling", color: "#F5F0E8", accent: "#C9A96E" },
                   { platform: "LinkedIn", handle: "nagelia-henry", stat: "Network", unit: "Professional", stat2: "Strategy", unit2: "Thought Leadership", color: "#FAF8F4", accent: "#1C3A5E" },
                 ].map((s, i) => (
