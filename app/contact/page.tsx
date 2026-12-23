@@ -10,6 +10,7 @@ const socials = [
   { label: "TikTok", value: "@bynagelia", href: "https://www.tiktok.com/@bynagelia", sub: "2,218 followers · 16.4K likes" },
   { label: "LinkedIn", value: "Nagelia Henry", href: "https://www.linkedin.com/in/nagelia-henry-7a2946234", sub: "Professional network" },
   { label: "Substack", value: "nagelia.substack.com", href: "https://nagelia.substack.com/", sub: "Essays & editorial writing" },
+  { label: "GitHub", value: "nageliadhenry-ux", href: "https://github.com/nageliadhenry-ux", sub: "Website code & projects" },
 ];
 
 export default function ContactPage() {
