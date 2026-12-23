@@ -6,7 +6,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 
 const platforms = [
   { name: "TikTok", handle: "@bynagelia", href: "https://www.tiktok.com/@bynagelia", followers: "2,218", stat: "16.4K Likes", desc: "Short-form video storytelling about beauty, life, and becoming.", image: "/images/social/social-1.jpg", color: "bg-navy" },
-  { name: "Instagram", handle: "@____nageliahenry", href: "https://www.instagram.com/____nageliahenry/", followers: "2,144", stat: "Beauty · Confidence · ASU '27", desc: "Visual diary of becoming — from NYC to Phoenix and everything in between.", image: "/images/social/social-2.png", color: "bg-slate-blue" },
+  { name: "Instagram", handle: "@____nageliahenry", href: "https://www.instagram.com/____nageliahenry/", followers: "2,144", stat: "Beauty · Confidence · ASU '28", desc: "Visual diary of becoming — from NYC to Phoenix and everything in between.", image: "/images/social/social-2.png", color: "bg-slate-blue" },
   { name: "Substack", handle: "nagelia.substack.com", href: "https://nagelia.substack.com/", followers: "Essays", stat: "Independent Writing", desc: "Culture, identity, creativity, and healing. Long-form storytelling without the algorithm.", image: "/images/projects/portfolio-writing.png", color: "bg-denim-blue" },
   { name: "LinkedIn", handle: "Nagelia Henry", href: "https://www.linkedin.com/in/nagelia-henry-7a2946234", followers: "Network", stat: "Professional", desc: "Strategy, industry insight, and career building in public.", image: "/images/projects/portfolio-home.png", color: "bg-navy-mid" },
 ];
