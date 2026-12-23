@@ -21,7 +21,7 @@ export default function ResumePage() {
               <span className="text-cream-dark">·</span>
               <a href="https://www.linkedin.com/in/nagelia-henry-7a2946234" target="_blank" rel="noopener noreferrer" className="hover:text-navy transition-colors">LinkedIn</a>
               <span className="text-cream-dark">·</span>
-              <a href="https://www.tiktok.com/@bynagelia" target="_blank" rel="noopener noreferrer" className="hover:text-navy transition-colors">@bynagelia</a>
+              <a href="https://www.tiktok.com/@by.nagelia" target="_blank" rel="noopener noreferrer" className="hover:text-navy transition-colors">@by.nagelia</a>
             </div>
           </AnimatedSection>
         </div>
